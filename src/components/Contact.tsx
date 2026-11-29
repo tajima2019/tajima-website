@@ -4,7 +4,7 @@ export function Contact() {
   return (
     <section id="contact" className="bg-foreground">
       <div className="mx-auto flex max-w-292 flex-col gap-4 px-6 py-10 lg:gap-6 lg:py-16">
-        <h2 className="text-[1.375rem] font-bold text-surface lg:text-[1.75rem]">
+        <h2 className="text-2xl font-display font-normal text-surface lg:text-[2rem]">
           Contact
         </h2>
         <ul className="flex flex-col gap-2 lg:grid lg:grid-cols-4 lg:gap-8">

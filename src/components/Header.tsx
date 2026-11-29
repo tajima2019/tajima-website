@@ -6,8 +6,7 @@ const links = [
 
 export function Header() {
   return (
-    <header className="mx-auto flex max-w-292 items-center justify-center px-4 py-3 lg:justify-between lg:px-6 lg:py-5">
-      <p className="hidden font-bold lg:block">My Name</p>
+    <header className="mx-auto flex max-w-292 items-center justify-center px-4 py-3 lg:justify-end lg:px-6 lg:py-5">
       <nav>
         <ul className="flex gap-2 rounded-full border border-line bg-surface px-3">
           {links.map((link) => (

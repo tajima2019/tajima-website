@@ -33,7 +33,7 @@ export function Works() {
       id="works"
       className="mx-auto flex max-w-292 flex-col gap-4 py-6 lg:gap-8 lg:py-12"
     >
-      <h2 className="px-6 text-[1.375rem] font-bold lg:text-[1.75rem]">
+      <h2 className="px-6 text-2xl font-display font-normal lg:text-[2rem]">
         Works
       </h2>
       <ul
