@@ -1,12 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Hero } from "../components/Hero";
+// import { Hero } from "../components/Hero";
 import { Works } from "../components/Works";
+import { About } from "../components/About";
 
 export const Route = createFileRoute("/")({
   component: () => (
     <>
-      <Hero />
+      {/* <Hero /> */}
       <Works />
+      <About />
     </>
   ),
 });
