@@ -8,10 +8,16 @@
   --color-line: #dddfe3;
   --color-placeholder: #e6e8eb;
   --color-accent: #1d64b0;
+  --font-sans: "Noto Sans JP Variable", sans-serif;
+  --font-display: "DotGothic16", sans-serif;
 }
 
 @layer base {
   body {
     @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply scroll-pt-16 lg:scroll-pt-20;
   }
 }
