@@ -18,4 +18,16 @@ export const histories: History[] = [
     title: "経歴の項目名2",
     description: "研究テーマや、担当したことを書きます。",
   },
+  {
+    id: "history-3",
+    period: "20XX年4月",
+    title: "経歴の項目名3",
+    description: "研究テーマや、担当したことを書きます。",
+  },
+  {
+    id: "history-4",
+    period: "20XX年4月",
+    title: "経歴の項目名4",
+    description: "研究テーマや、担当したことを書きます。",
+  },
 ];
