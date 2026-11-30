@@ -16,4 +16,8 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  html {
+    @apply scroll-pt-16 lg:scroll-pt-20;
+  }
 }
